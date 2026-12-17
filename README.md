@@ -2,12 +2,11 @@
 
 # 🏮 《陰陽師》御魂屬性全景檢視與留／棄魂助手
 
-[更新邏輯說明][link-to-logic]
-
 > **一覽每顆御魂、各號位與二件套效果的適用式神，幫你更有依據地決定留魂或棄魂!**
 
-[link-to-logic]: https://github.com/seimei532/DropOnmyojiSouls/blob/main/doc/LOGIC_GUIDE.md
-
+[link-to-logic]: https://github.com/seimei532/DropOnmyojiSouls/blob/main/docs/LOGIC_GUIDE.md
+---
+跳到 [更新邏輯說明][link-to-logic]
 ---
 ## 一、 簡介
 
@@ -26,7 +25,7 @@
 
 > [更詳細說明][link-to-details]
 
-[link-to-details]: https://github.com/seimei532/DropOnmyojiSouls/blob/main/doc/FILTERS_AND_WORKFLOW.md
+[link-to-details]: https://github.com/seimei532/DropOnmyojiSouls/blob/main/docs/FILTERS_AND_WORKFLOW.md
 
 
 ### 畫面預覽
