@@ -4,9 +4,10 @@
 
 > **一覽每顆御魂、各號位與二件套效果的適用式神，幫你更有依據地決定留魂或棄魂!**
 
+👉 快速前往：[更新邏輯說明][link-to-logic] | [篩選與操作說明][link-to-details]
+
 [link-to-logic]: https://github.com/seimei532/DropOnmyojiSouls/blob/main/docs/LOGIC_GUIDE.md
----
-跳到 [更新邏輯說明][link-to-logic]
+[link-to-details]: https://github.com/seimei532/DropOnmyojiSouls/blob/main/docs/FILTERS_AND_WORKFLOW.md
 ---
 ## 一、 簡介
 
