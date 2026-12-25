@@ -1,4 +1,4 @@
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/seimei532/DropOnmyojiSouls/blob/main/DropOnmyojiSouls_Pub_v2.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/seimei532/DropOnmyojiSouls/blob/main/DropOnmyojiSouls.ipynb)
 
 # 🏮 《陰陽師》御魂屬性全景檢視與留／棄魂助手
 
@@ -11,7 +11,7 @@
 ---
 ## 一、 簡介
 
-隨著御魂數量不斷增加 (**但背包上限不增加!**)，玩家往往不清楚某顆御魂的特定主／副屬性究竟「哪些式神會用到」、又「在什麼場合才有用」。
+隨著御魂數量不斷增加 (**但背包上限永遠不夠!**)，玩家往往不清楚某顆御魂的特定主／副屬性究竟「哪些式神會用到」、又「在什麼場合才有用」。
 
 本工具將式神—御魂配置資料結構化，協助你**一覽每個御魂、各號位與二件套效果所對應的適用式神**，讓你能夠依據常用式神與副本篩選，**個性化、選擇性地決定哪些御魂／屬性可以放心丟棄**。
 
@@ -31,7 +31,7 @@
 
 ### 畫面預覽
 
-| 預覽1 | 預覽2 | 預覽3 |
+| 總覽 | 總覽(續) | 單個御魂檢查 |
 | :---: | :---: | :---: |
 | ![UI 總覽](demo/demo_1.jpg) | ![副屬性整合](demo/demo_2.jpg) | ![篩選結果](demo/demo_3.jpg) |
 
@@ -56,6 +56,7 @@
   * `任意`：主屬性寫「任意」時，由副屬性要求補位。
   * `補全`：依副屬性要求自動帶出對應二件套御魂。
   * `散件`：依副屬性或 2/4/6 主屬性推斷目標並媒合二件套御魂。
+  * `次`（`次推薦`／`次任意`／`次補全`／`次散件`）：依主屬性自動帶出對應副屬性。
 
 詳細推斷邏輯請參閱 [`LOGIC_GUIDE.md`](docs/LOGIC_GUIDE.md)
 * **式神篩選 — 包含 / 排除**：支援 **SP** / **SSR** / **SR** / **R** / **N** 與 **`ALL`** 標籤；未指定包含預設為**全部**，排除預設為**空**。
