@@ -1,14 +1,24 @@
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/seimei532/DropOnmyojiSouls/blob/main/DropOnmyojiSouls.ipynb)
+<div align="center">
 
 # 🏮 《陰陽師》御魂屬性全景檢視與留／棄魂助手
 
-> **一覽每顆御魂、各號位與二件套效果的適用式神，幫你更有依據地決定留魂或棄魂!**
+**一覽每顆御魂、各號位與二件套效果的適用式神，幫你更有依據地決定留魂或棄魂!**
 
-👉 快速前往：[更新邏輯說明][link-to-logic] | [篩選與操作說明][link-to-details]
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/seimei532/DropOnmyojiSouls/blob/main/DropOnmyojiSouls.ipynb)
+
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/fanren5147)
+
+*👆 支持維護 ／ 加速更新 ／ 鼓勵繼續肝...*
+
+👉 **快速前往**：[更新邏輯說明][link-to-logic] | [篩選與操作說明][link-to-details]
+
+</div>
 
 [link-to-logic]: https://github.com/seimei532/DropOnmyojiSouls/blob/main/docs/LOGIC_GUIDE.md
 [link-to-details]: https://github.com/seimei532/DropOnmyojiSouls/blob/main/docs/FILTERS_AND_WORKFLOW.md
+
 ---
+
 ## 一、 簡介
 
 隨著御魂數量不斷增加 (**但背包上限永遠不夠!**)，玩家往往不清楚某顆御魂的特定主／副屬性究竟「哪些式神會用到」、又「在什麼場合才有用」。
